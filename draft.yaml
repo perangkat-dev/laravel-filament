@@ -1,0 +1,9 @@
+models:
+  User:
+    name: string
+    email: string unique
+    email_verified_at: timestamp nullable
+    password: string
+    remember_token: rememberToken
+    role: string default:user
+    is_active: boolean default:true
