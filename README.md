@@ -228,5 +228,3 @@ git push origin main:main
 ---
 *Dibuat untuk kebutuhan pengembangan aplikasi yang efisien, ringkas, dan terstruktur.*
 ```
-
----
