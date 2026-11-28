@@ -1,5 +1,4 @@
 
-```markdown
 # Setup Laravel + Filament + Blueprint di GitHub Codespaces
 
 Panduan ini berisi langkah-langkah konfigurasi environment, instalasi Laravel, Laravel Blueprint, dan Filament untuk pengembangan aplikasi yang efisien di GitHub Codespaces.
@@ -12,7 +11,7 @@ Panduan ini berisi langkah-langkah konfigurasi environment, instalasi Laravel, L
 5. [Instalasi & Konfigurasi Filament](#5-instalasi--konfigurasi-filament)
 6. [Troubleshooting](#6-troubleshooting)
 
----
+
 
 ## 1. Konfigurasi Devcontainer
 
